@@ -1,6 +1,6 @@
 {
   "name": "ai-agent-trace",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Structured logger and CLI visualizer for AI agent traces (LLM calls, tool calls, reasoning)",
   "type": "module",
   "main": "./dist/index.js",
