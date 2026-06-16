@@ -1,4 +1,6 @@
-# agent-trace
+# ai-agent-trace
+
+[![npm](https://img.shields.io/npm/v/ai-agent-trace)](https://www.npmjs.com/package/ai-agent-trace)
 
 Structured logger and CLI timeline viewer for AI agent traces. Logs LLM calls, tool calls, and reasoning steps to JSONL files, then renders them as a color timeline in your terminal.
 
@@ -7,15 +9,15 @@ No external dependencies — just Node built-ins and raw ANSI codes.
 ## Install
 
 ```bash
-npm install agent-trace
+npm install ai-agent-trace
 # or globally for the CLI
-npm install -g agent-trace
+npm install -g ai-agent-trace
 ```
 
 ## Logger API
 
 ```typescript
-import { AgentTracer } from "agent-trace";
+import { AgentTracer } from "ai-agent-trace";
 
 const tracer = new AgentTracer({
   outputFile: "trace.jsonl",
@@ -56,7 +58,7 @@ tracer.endStep();
 
 ```typescript
 import Anthropic from "@anthropic-ai/sdk";
-import { AgentTracer } from "agent-trace";
+import { AgentTracer } from "ai-agent-trace";
 
 const client = new Anthropic();
 const tracer = new AgentTracer({ outputFile: "trace.jsonl" });
@@ -96,14 +98,14 @@ agent-trace view <file.jsonl> [options]
 ### Options
 
 | Flag | Description |
-|------|-------------|
+| ------- | ----------- |
 | `--full` | Show complete prompt/response without truncation |
 | `--filter <type>` | Show only: `llm_call` \| `tool_call` \| `reasoning` \| `step_start` \| `step_end` |
 | `--session <id>` | Filter to a specific session ID |
 
 ### Example output
 
-```
+```text
 ┌─ STEP: gather context ──────────────────────────────────
 12:00:01 ◆ LLM claude-sonnet-4-6  1.85s  tokens: 1200↑ 340↓
   prompt: Summarize this document...
