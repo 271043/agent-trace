@@ -43,5 +43,13 @@
     "llm",
     "cli"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/271043/ai-agent-trace.git"
+  },
+  "homepage": "https://github.com/271043/ai-agent-trace#readme",
+  "bugs": {
+    "url": "https://github.com/271043/ai-agent-trace/issues"
+  }
 }
