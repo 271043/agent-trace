@@ -1,6 +1,6 @@
 {
   "name": "ai-agent-trace",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Structured logger and CLI visualizer for AI agent traces (LLM calls, tool calls, reasoning)",
   "type": "module",
   "main": "./dist/index.js",
@@ -35,6 +35,13 @@
   "engines": {
     "node": ">=18.0.0"
   },
-  "keywords": ["ai", "agent", "tracing", "logging", "llm", "cli"],
+  "keywords": [
+    "ai",
+    "agent",
+    "tracing",
+    "logging",
+    "llm",
+    "cli"
+  ],
   "license": "MIT"
 }
