@@ -1,5 +1,5 @@
 {
-  "name": "@sharpbits/agent-trace",
+  "name": "ai-agent-trace",
   "version": "0.1.0",
   "description": "Structured logger and CLI visualizer for AI agent traces (LLM calls, tool calls, reasoning)",
   "type": "module",
